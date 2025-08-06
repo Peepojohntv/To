@@ -39,3 +39,101 @@ video {
     height: 100%;
     object-fit: cover;
 }
+
+.video-overlay {
+    position: absolute;
+    bottom: 60px; /* Adjusted for footer */
+    left: 0;
+    width: 100%;
+    padding: 20px;
+    color: white;
+    background: linear-gradient(to top, rgba(0,0,0,0.7) 20%, rgba(0,0,0,0));
+    box-sizing: border-box;
+}
+
+.video-info h3 {
+    margin: 0 0 5px 0;
+}
+
+.video-info p {
+    margin: 0 0 10px 0;
+}
+
+.music-info {
+    display: flex;
+    align-items: center;
+}
+
+.music-icon {
+    margin-right: 10px;
+}
+
+.video-sidebar {
+    position: absolute;
+    right: 10px;
+    bottom: 120px; /* Adjusted for footer */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: white;
+}
+
+.sidebar-icon {
+    text-align: center;
+    margin-bottom: 20px;
+    cursor: pointer;
+}
+
+.sidebar-icon span {
+    font-size: 30px;
+}
+
+.sidebar-icon p {
+    margin: 5px 0 0 0;
+    font-size: 14px;
+}
+
+.like-icon {
+    transition: all 0.2s ease-in-out;
+}
+
+.like-icon.liked {
+    color: red;
+    transform: scale(1.2);
+}
+
+.footer-nav {
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    max-width: 500px;
+    background-color: #000;
+    color: #aaa;
+    display: flex;
+    justify-content: space-around;
+    padding: 10px 0;
+    border-top: 1px solid #333;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+
+.nav-icon {
+    text-align: center;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.nav-icon.active {
+    color: white;
+}
+
+.nav-icon:nth-child(3) { /* The plus icon */
+    font-size: 24px;
+    border: 2px solid white;
+    border-radius: 10px;
+    padding: 5px 10px;
+    margin-top: -10px;
+    background-color: #000;
+}
